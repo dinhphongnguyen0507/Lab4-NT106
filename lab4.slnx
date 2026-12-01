@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="../lab4/lab4/lab4.csproj" Id="606f4126-6165-49a4-aa3d-26b801076239" />
   <Project Path="bai2/bai2.csproj" />
-  <Project Path="D:/Lab4Bai3/Lab4Bai3/Lab4Bai3.csproj" />
+  <Project Path="lab4/lab4/lab4.csproj" Id="606f4126-6165-49a4-aa3d-26b801076239" />
+  <Project Path="NT106-Lab4-master/NT106-Lab4-master/Bai7/Bai7.csproj" />
   <Project Path="WinFormsApp1/WinFormsApp1/bai01.csproj" />
 </Solution>
