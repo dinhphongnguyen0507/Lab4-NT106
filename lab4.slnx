@@ -1,5 +1,4 @@
 <Solution>
-  <Project Path="../../../C#/lab4/lab4/lab4.csproj" Id="606f4126-6165-49a4-aa3d-26b801076239" />
-  <Project Path="../source/repos/WinFormsApp1/WinFormsApp1/bai01.csproj" />
   <Project Path="bai2/bai2.csproj" />
+  <Project Path="WinFormsApp1/WinFormsApp1/bai01.csproj" />
 </Solution>
